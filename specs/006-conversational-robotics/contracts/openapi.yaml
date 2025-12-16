@@ -1,0 +1,53 @@
+openapi: 3.0.0
+info:
+  title: Conversational Robotics API
+  version: 1.0.0
+paths:
+  /chat:
+    post:
+      summary: Get a response from the RAG chatbot
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query:
+                  type: string
+                  example: "What is a digital twin?"
+      responses:
+        '200':
+          description: A successful response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  response:
+                    type: string
+                    example: "A digital twin is a virtual model of a physical object."
+  /translate:
+    post:
+      summary: Translate text to Urdu
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                text:
+                  type: string
+                  example: "Hello, world!"
+      responses:
+        '200':
+          description: A successful response
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  translation:
+                    type: string
+                    example: "ہیلو، دنیا!"

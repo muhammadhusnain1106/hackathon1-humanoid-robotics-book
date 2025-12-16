@@ -1,0 +1,216 @@
+/**
+ * Global CSS for Docusaurus
+ * Custom UI Theme – Humanoid Robotics Book
+ */
+
+/* =========================
+   LIGHT THEME
+========================= */
+:root {
+  --ifm-color-primary: #445ad4;
+  --ifm-color-primary-dark: #3a4db0;
+  --ifm-color-primary-darker: #33439c;
+  --ifm-color-primary-darkest: #2a3380;
+  --ifm-color-primary-light: #5a6ed9;
+  --ifm-color-primary-lighter: #6b7ce0;
+  --ifm-color-primary-lightest: #8c9dee;
+
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, sans-serif;
+
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   DARK THEME
+========================= */
+[data-theme='dark'] {
+  --ifm-color-primary: #445ad4;
+  --ifm-color-primary-dark: #3a4db0;
+  --ifm-color-primary-darker: #33439c;
+  --ifm-color-primary-darkest: #2a3380;
+  --ifm-color-primary-light: #5a6ed9;
+  --ifm-color-primary-lighter: #6b7ce0;
+  --ifm-color-primary-lightest: #8c9dee;
+
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   LAYOUT IMPROVEMENTS
+========================= */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* =========================
+   MARKDOWN CONTENT
+========================= */
+.markdown h1 {
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+}
+
+.markdown h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.markdown p {
+  line-height: 1.75;
+  font-size: 1rem;
+}
+
+/* Code blocks */
+pre {
+  border-radius: 14px;
+}
+
+/* =========================
+   SIDEBAR STYLING
+========================= */
+.theme-doc-sidebar-container {
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.menu__link {
+  border-radius: 10px;
+}
+
+.menu__link--active {
+  background: rgba(68, 90, 212, 0.15); /* primary color with transparency */
+  font-weight: 600;
+  color: #445ad4;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  backdrop-filter: blur(10px);
+}
+
+.navbar__title {
+  font-weight: 700;
+  color: #445ad4;
+}
+
+.navbar img{
+  border-radius: 70%;
+  width: 80%;
+  margin-left: 16%;
+}
+/* =========================
+   CARDS & HOVER EFFECTS
+========================= */
+.card {
+  border-radius: 18px;
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.15);
+  border: 1px solid #445ad4;
+}
+
+/* =========================
+   LINKS & BUTTONS
+========================= */
+a {
+  font-weight: 500;
+  color: #445ad4;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #33439c;
+}
+
+.button {
+  border-radius: 12px;
+  background-color: #445ad4;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background-color: #33439c;
+  color: #fff;
+}
+
+/* Footer background and text */
+.footer {
+  background-color: #001f4d; /* dark blue */
+  color: #ffffff;
+  padding: 70px 20px;
+}
+
+/* Footer links */
+.footer a {
+  color: #fff; /* golden links */
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #8c9dee; /* hover white */
+  text-decoration: underline;
+}
+
+/* Footer sections spacing */
+.footer .footer__links {
+  display: flex;
+  justify-content: flex-end; /* ✅ Right align the sections */
+  flex-wrap: wrap;
+  border-bottom: 1px solid #ffffff33; /* line above copyright */
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+/* Footer sections individual spacing */
+.footer .footer__links > div {
+  margin: 10px 20px; /* thoda horizontal spacing */
+  min-width: 150px;
+  margin-right: 6%;
+}
+
+/* Footer bottom */
+.footer .footer__bottom {
+  text-align: center; /* ✅ Footer bottom text right aligned */
+  margin-top: 30px;
+  font-size: 16px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .markdown h1 {
+    font-size: 1.9rem;
+  }
+
+  .main-wrapper {
+    padding: 0 1rem;
+  }
+
+  .button {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Footer right align → center on mobile */
+  .footer .footer__links,
+  .footer .footer__bottom {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .footer .footer__links > div {
+    margin: 10px 0;
+  }
+}
